@@ -15,7 +15,7 @@ import websocket.SubscriberRunner;
 
 public class Main {
 
-  private static final int TOTAL_SWIPES = 1000000;
+  private static final int TOTAL_SWIPES = 500000;
   private static final int WARMUP_THREADS = 32;
   private static final int WARMUP_REQUESTS_PER_THREAD = 1000;
   private static final int MAIN_THREADS = 200;
